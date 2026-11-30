@@ -1,6 +1,6 @@
 ![Michael Rey Belga (@KhelProgramming). Software engineering and computer vision. A floating desk powers on and detects a leaf.](./assets/desk-boot-up.svg)
 
-I’m a fourth-year Computer Science student learning to train vision models and build applications around them.
+I’m a fourth-year Computer Science student at Bicol University.
 
 ## Tech stack
 
