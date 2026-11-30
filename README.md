@@ -2,6 +2,8 @@
 
 I’m a fourth-year Computer Science student at Bicol University.
 
+[![Connect on LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-23415A?style=flat&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTIwLjQ1IDJIMy41NUMyLjY5IDIgMiAyLjY4IDIgMy41MnYxNi45NkMyIDIxLjMyIDIuNjkgMjIgMy41NSAyMmgxNi45Yy44NiAwIDEuNTUtLjY4IDEuNTUtMS41MlYzLjUyQzIyIDIuNjggMjEuMzEgMiAyMC40NSAyek04IDE5SDVWOS41aDNWMTl6TTYuNSA4LjJhMS43IDEuNyAwIDEgMSAwLTMuNCAxLjcgMS43IDAgMCAxIDAgMy40ek0xOSAxOWgtM3YtNC42YzAtMS4xIDAtMi41LTEuNS0yLjVzLTEuOCAxLjItMS44IDIuNFYxOWgtM1Y5LjVoMi45djEuM2EzLjEgMy4xIDAgMCAxIDIuOC0xLjVjMyAwIDMuNiAxLjkgMy42IDQuNFYxOXoiLz48L3N2Zz4%3D)](https://www.linkedin.com/in/michael-rey-belga-958404353/)
+
 ## Tech stack
 
 **Vision & ML**  
@@ -33,5 +35,3 @@ I’m a fourth-year Computer Science student at Bicol University.
   <a href="https://github.com/KhelProgramming/Portfolio-Mobile-Application"><img src="./assets/selected-work-mobile-portfolio.svg" width="49%" alt="3D mobile portfolio. An interactive keyboard built with Expo." title="View the 3D mobile portfolio repository"></a>
   <img src="./assets/selected-work-web-portfolio.svg" width="49%" alt="3D web portfolio, in progress. A floating workspace with day and night modes." title="3D web portfolio · In progress">
 </p>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTIwLjQ1IDJIMy41NUMyLjY5IDIgMiAyLjY4IDIgMy41MnYxNi45NkMyIDIxLjMyIDIuNjkgMjIgMy41NSAyMmgxNi45Yy44NiAwIDEuNTUtLjY4IDEuNTUtMS41MlYzLjUyQzIyIDIuNjggMjEuMzEgMiAyMC40NSAyek04IDE5SDVWOS41aDNWMTl6TTYuNSA4LjJhMS43IDEuNyAwIDEgMSAwLTMuNCAxLjcgMS43IDAgMCAxIDAgMy40ek0xOSAxOWgtM3YtNC42YzAtMS4xIDAtMi41LTEuNS0yLjVzLTEuOCAxLjItMS44IDIuNFYxOWgtM1Y5LjVoMi45djEuM2EzLjEgMy4xIDAgMCAxIDIuOC0xLjVjMyAwIDMuNiAxLjkgMy42IDQuNFYxOXoiLz48L3N2Zz4%3D)](https://www.linkedin.com/in/michael-rey-belga-958404353/)
