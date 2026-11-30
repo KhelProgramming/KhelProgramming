@@ -20,7 +20,7 @@ I’m a fourth-year Computer Science student learning to train vision models and
 
 **Computer vision**
 
-- **ALECO attendance system** · Team project for dual-camera employee time-in and time-out.
+- **ALECO attendance system** · I built a dual-camera facial recognition system that records employee time-in and time-out. [Private repository](https://github.com/KhelProgramming/FacialRecognitionALECO).
 - [**Touch**](https://github.com/KhelProgramming/Touch-Final) · Hand gestures for mouse and keyboard input.
 
 **Applications**
