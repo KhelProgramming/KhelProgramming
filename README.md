@@ -18,15 +18,20 @@ I’m a fourth-year Computer Science student learning to train vision models and
 
 ## Selected work
 
-**Computer vision**
+<p>
+  <a href="https://github.com/KhelProgramming/FacialRecognitionALECO">
+    <img src="./assets/selected-work-aleco-attendance.svg" width="100%" alt="ALECO attendance system. Solo project using dual-camera facial recognition for employee time-in and time-out." title="View the ALECO attendance system repository">
+  </a>
+</p>
 
-- [**ALECO attendance system**](https://github.com/KhelProgramming/FacialRecognitionALECO) · A dual-camera facial recognition attendance system I built to automate employee time-in and time-out.
-- [**Touch**](https://github.com/KhelProgramming/Touch-Final) · Hand gestures for mouse and keyboard input.
+<p>
+  <a href="https://github.com/KhelProgramming/Touch-Final"><img src="./assets/selected-work-touch.svg" width="49%" alt="Touch. Hand gestures for mouse and keyboard control." title="View the Touch repository"></a>
+  <a href="https://github.com/KhelProgramming/QuickMartPOS"><img src="./assets/selected-work-quickmart-pos.svg" width="49%" alt="QuickMartPOS. Cash checkout, barcode scanning, and inventory. Preview shows its MySQL schema." title="View the QuickMartPOS repository"></a>
+</p>
 
-**Applications**
-
-- [**QuickMartPOS**](https://github.com/KhelProgramming/QuickMartPOS) · Cash checkout, barcode scanning, and inventory.
-- [**3D mobile portfolio**](https://github.com/KhelProgramming/Portfolio-Mobile-Application) · An interactive keyboard built with Expo.
-- **3D web portfolio** · A floating workspace with day and night modes. In progress.
+<p>
+  <a href="https://github.com/KhelProgramming/Portfolio-Mobile-Application"><img src="./assets/selected-work-mobile-portfolio.svg" width="49%" alt="3D mobile portfolio. An interactive keyboard built with Expo." title="View the 3D mobile portfolio repository"></a>
+  <img src="./assets/selected-work-web-portfolio.svg" width="49%" alt="3D web portfolio, in progress. A floating workspace with day and night modes." title="3D web portfolio · In progress">
+</p>
 
 [All repositories](https://github.com/KhelProgramming?tab=repositories) · [Email](mailto:belgamichaelrey@gmail.com)
