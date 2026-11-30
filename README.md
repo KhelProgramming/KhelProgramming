@@ -26,7 +26,7 @@ I’m a fourth-year Computer Science student learning to train vision models and
 
 <p>
   <a href="https://github.com/KhelProgramming/Touch-Final"><img src="./assets/selected-work-touch.svg" width="49%" alt="Touch. Hand gestures for mouse and keyboard control." title="View the Touch repository"></a>
-  <a href="https://github.com/KhelProgramming/QuickMartPOS"><img src="./assets/selected-work-quickmart-pos.svg" width="49%" alt="QuickMartPOS. Cash checkout, barcode scanning, and inventory. Preview shows its MySQL schema." title="View the QuickMartPOS repository"></a>
+  <a href="https://github.com/KhelProgramming/QuickMartPOS"><img src="./assets/selected-work-quickmart-pos.svg" width="49%" alt="QuickMartPOS. Cash checkout, barcode scanning, and inventory. Preview shows the cashier screen and cash checkout with sample groceries." title="View the QuickMartPOS repository"></a>
 </p>
 
 <p>
