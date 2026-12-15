@@ -32,6 +32,6 @@ I’m a fourth-year Computer Science student at Bicol University.
 </p>
 
 <p>
-  <a href="https://github.com/KhelProgramming/Portfolio-Mobile-Application"><img src="./assets/selected-work-mobile-portfolio.svg width="49%" alt="3D mobile portfolio. An interactive keyboard built with Expo." title="View the 3D mobile portfolio repository"></a>
+  <a href="https://github.com/KhelProgramming/Portfolio-Mobile-Application"><img src="./assets/selected-work-mobile-portfolio.svg" width="49%" alt="3D mobile portfolio. An interactive keyboard built with Expo." title="View the 3D mobile portfolio repository"></a>
   <a href="https://michaelreybelga.pages.dev/"><img src="./assets/selected-work-web-portfolio.svg" width="49%" alt="Between Deadlines. An interactive 3D web portfolio with day and night modes." title="Explore Between Deadlines, the live 3D web portfolio"></a>
 </p>
